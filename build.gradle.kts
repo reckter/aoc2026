@@ -36,6 +36,7 @@ dependencies {
     implementation("org.reflections:reflections:0.10.2")
     implementation("com.squareup.okhttp3:okhttp:5.5.1")
     implementation(kotlin("reflect"))
+    runtimeOnly("org.slf4j:slf4j-nop:1.7.36") // silences SLF4J warning from reflections
     testImplementation(platform("org.junit:junit-bom:6.1.3"))
     testImplementation("org.junit.jupiter:junit-jupiter-api")
     testImplementation("org.junit.jupiter:junit-jupiter-params")
