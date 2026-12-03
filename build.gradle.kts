@@ -59,5 +59,5 @@ tasks.test {
 }
 val compileKotlin: KotlinCompile by tasks
 compileKotlin.compilerOptions {
-	freeCompilerArgs.set(listOf("-Xnested-type-aliases"))
+    freeCompilerArgs.set(listOf("-Xnested-type-aliases"))
 }

@@ -47,10 +47,14 @@ fun Coord3D<Int>.getNeighbors(noEdges: Boolean = false): List<Coord3D<Int>> {
 }
 
 fun Coord3D<Int>.manhattenDistance(to: Coord3D<Int>): Int = abs(this.x - to.x) + abs(this.y - to.y) + abs(this.z - to.z)
-fun Coord3D<Int>.euclidDistanceForSorting(to: Coord3D<Int>): Double = (this.x.toDouble() - to.x).pow(2.0) + (this.y.toDouble() - to.y).pow(
-	2.0
-) + (this.z.toDouble() - to.z).pow(
-	2.0
-)
-fun Coord3D<Int>.euclidDistance(to: Coord3D<Int>): Double = sqrt(this.euclidDistanceForSorting(to))
 
+fun Coord3D<Int>.euclidDistanceForSorting(to: Coord3D<Int>): Double =
+    (this.x.toDouble() - to.x).pow(2.0) +
+        (this.y.toDouble() - to.y).pow(
+            2.0,
+        ) +
+        (this.z.toDouble() - to.z).pow(
+            2.0,
+        )
+
+fun Coord3D<Int>.euclidDistance(to: Coord3D<Int>): Double = sqrt(this.euclidDistanceForSorting(to))

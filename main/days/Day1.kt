@@ -21,7 +21,6 @@ class Day1 : Day {
     }
 
     override fun solvePart2() {
-
         loadInput()
             .toIntegers()
             .groupBy { it }
